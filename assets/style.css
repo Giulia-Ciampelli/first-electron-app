@@ -36,6 +36,8 @@ h1 {
 
 #header-logo {
     vertical-align: middle;
+    width: 35px;
+    margin-right: 0.5rem;
 }
 
 /* sezione main */

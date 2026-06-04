@@ -7,6 +7,8 @@ function createWindow() {
         height: 600,
         resizable: true,
         backgroundColor: '#f6f8f9',
+        title: 'Lista della spesa v1.0.0',
+        icon: path.join(__dirname, 'assets', 'img', 'basket-shopping-solid.ico'),
         webPreferences: {
             nodeIntegration: false,
             contextIsolation: true,

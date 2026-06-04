@@ -11,7 +11,8 @@
     "appId": "com.yourname.toboolist",
     "productName": "Lista della spesa",
     "win": {
-      "target": "portable"
+      "target": "portable",
+      "icon": "assets/img/basket-shopping-solid.ico"
     }
   },
   "keywords": [],
