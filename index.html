@@ -4,7 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- css -->
     <link rel="stylesheet" href="assets/style.css">
+
+    <!-- font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -15,24 +22,37 @@
 
 <body>
     <!-- sezione header -->
-    <header>
-        <img src="assets/img/basket-shopping-solid-full.svg" id="header-logo" alt="logo Toboolist">
-        <h1>Lista della spesa</h1>
+    <header class="border-bottom py-3">
+        <div class="container d-flex align-items-center gap-2">
+            <img src="assets/img/basket-shopping-solid-full.svg" id="header-logo" alt="logo lista della spesa">
+            <h1 class="h4 m-0 fw-bold">Lista della spesa</h1>
+        </div>
     </header>
 
-    <main>
+    <main class="container my-4 py-3 px-3">
+
         <!-- sezione opzioni -->
-        <div class="options">
-            <input type="text" id="itemInput" placeholder="Aggiungi elemento...">
-            <button class="blue-button">Aggiungi</button>
-            <button class="grey-button">Cancella</button>
-            <hr>
+        <div class="row g-2 align-items-center mb-3">
+            <div class="col">
+                <input type="text" class="form-control p-2 w-75" id="itemInput" placeholder="Aggiungi elemento...">
+            </div>
+            <div class="col-auto">
+                <button class="btn btn-app-primary w-100">
+                    Aggiungi
+                </button>
+            </div>
+            <div class="col-auto">
+                <button class="btn btn-app-secondary w-100">
+                    Cancella
+                </button>
+            </div>
         </div>
+        <hr class="my-3">
 
         <!-- sezione spesa -->
         <details open>
-            <summary class="listTitle">Lista della spesa</summary>
-            <ul id="list"></ul>
+            <summary class="fw-bold listTitle">Lista della spesa</summary>
+            <ul class="list-unstyled" id="list"></ul>
         </details>
     </main>
     <script src="assets/js/scripts.js"></script>

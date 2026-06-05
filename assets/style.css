@@ -1,91 +1,66 @@
 :root {
-    --background: #f6f8f9;
-    --blue-button: #47adf1;
-    --editorial: #45abe9;
-    --q1-goals: #9c72e4;
-    --recruiting: #64c0a9;
-    --mobile: #f29e33;
-    --website: #d863a1;
-    --sales: #b0c926;
+    --header: #a7dadf;
+    --background: #acb6bb;
+    --primary: #4eaff0;
+    --secondary: #f27c76;
     --font-colour: #444851;
     --check: #65c0a9;
-    --cross: #eb5952;
 }
 
 * {
     font-family: "Roboto";
     font-weight: 500;
+    color: var(--font-colour);
 }
 
 body {
     margin: 0;
-    background-color: var(--background);
 }
 
 /* sezione header */
 header {
-    background-color: white;
-    padding-left: 1rem;
+    background-color: var(--header);
 }
 
 h1 {
-    display: inline-block;
-    vertical-align: middle;
     font-weight: 900;
 }
 
 #header-logo {
-    vertical-align: middle;
     width: 35px;
-    margin-right: 0.5rem;
 }
 
 /* sezione main */
 main {
-    background-color: white;
-    margin: 3rem 10rem 0rem;
     border-radius: 10px;
-    padding: 1rem 6rem;
+    background-color: var(--background);
 }
 
 /* sezione opzioni */
-.options {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    margin-bottom: 1rem;
-}
-
-.blue-button {
-    background-color: var(--blue-button);
-    color: white;
-    border-radius: 5px;
-    border: 1px solid;
-    border: none;
-    padding: 8px;
-    vertical-align: middle;
-}
-
-.grey-button {
-    background-color: white;
-    color: lightgray;
-    border-radius: 5px;
-    border: 1px solid;
-    padding: 8px;
-    vertical-align: middle;
-}
-
 hr {
-    border: 1px solid var(--background);
-    margin-left: -6rem;
-    margin-right: -6rem;
+    border: 1px solid var(--font-colour);
+}
+
+.btn-app-primary {
+    background-color: var(--primary);
+    border: none;
+}
+
+.btn-app-primary:hover {
+    background-color: #3a96d4;
+}
+
+.btn-app-secondary {
+    background-color: var(--secondary);
+    border: none;
+}
+
+.btn-app-secondary:hover {
+    background-color: #c56e69;
 }
 
 #itemInput {
-    width: 75%;
-    padding: 8px;
     border: 1px solid var(--background);
-    border-radius: 5px;
 }
 
 /* sezione liste */
@@ -95,16 +70,9 @@ details {
 
 summary {
     font-weight: 900;
-    margin-bottom: 0;
-}
-
-ul {
-    list-style-type: none;
-    margin-left: -40px;
 }
 
 li {
-    line-height: 2rem;
     cursor: pointer;
 }
 
